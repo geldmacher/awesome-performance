@@ -56,6 +56,7 @@ web-vitals JavaScript library to send data to Google Analytics.
 - ["constant-locals-loader" for Webpack](https://www.npmjs.com/package/constant-locals-loader) - This loader optimizes the output of mini-css-extract-plugin and/or css-loader, entirely removing the potentially large CSS classname mappings normally inlined into your bundle when using CSS Modules.
 - [Speed Measure Plugin for webpack](https://www.npmjs.com/package/speed-measure-webpack-plugin) - This plugin measures your webpack build speed.
 - [Layout Shift GIF Generator](https://github.com/workeffortwaste/layout-shift-gif) - Visualise the Core Web Vitals metric Cumulative Layout Shift (CLS) with a simple GIF.
+- [PageGuard](https://pageguard.qiudeqiu.workers.dev) - Free website health scanner with Core Web Vitals (LCP, FCP, CLS, TTFB), SEO, accessibility, and AI-powered performance recommendations.
 
 ## Converter
 
