@@ -62,6 +62,7 @@ web-vitals JavaScript library to send data to Google Analytics.
 - [webp](https://developers.google.com/speed/webp) - WebP is a modern **image format** that provides superior **lossless and lossy** compression for images on the web. Using WebP, webmasters and web developers can create smaller, richer images that make the web faster.
 - [FFmpeg](https://www.ffmpeg.org/) - Converting **video** and **audio** has never been so easy.
 - [svgo](https://github.com/svg/svgo) - **SVG O**ptimizer is a Nodejs-based tool for optimizing SVG vector graphics files ([Web GUI](https://jakearchibald.github.io/svgomg/)).
+- [Zapixal](https://zapixal.com) - Free, client-side image compression and conversion tool powered by WebAssembly and Canvas API for zero-server processing.
 
 ## Other awesome lists
 
